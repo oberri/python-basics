@@ -1,7 +1,7 @@
 [project]
 name = "python-basics"
 version = "0.1.0"
-description = "Add your description here"
+description = "Learning Python basics"
 readme = "README.md"
 authors = [
     { name = "Nadia ovrreiz" }
